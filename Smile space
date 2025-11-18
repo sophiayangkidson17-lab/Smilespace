@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileSpace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">SmileSpace</h1>
+    <nav id="nav">
+        <a href="#">Home</a>
+        <a href="#">Fun</a>
+        <a href="#">Life</a>
+        <a href="#">Trends</a>
+        <a href="#">Random</a>
+        <a href="#" class="contact-btn">Contact</a>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Welcome to SmileSpace 😄</h2>
+        <p>Your daily drop of fun, vibes, chaos & happy moments.</p>
+    </section>
+
+    <section class="posts">
+
+        <article class="post">
+            <h3>✨ First Post: Welcome to SmileSpace!</h3>
+            <p class="date">Published: Jan 2025</p>
+            <p>Welcome to SmileSpace — the fun side of the internet! Expect good vibes, stories, random thoughts, and all the things that make life less boring.</p>
+            <a href="#" class="readmore">Read More →</a>
+        </article>
+
+        <article class="post">
+            <h3> 10 Things That Made Me Smile This Week</h3>
+            <p class="date">Published: Jan 2025</p>
+            <p>A chaotic list of vibes: memes, music, cats, food, unexpected moments, and tiny joys.</p>
+            <a href="#" class="readmore">Read More →</a>
+        </article>
+
+        <article class="post">
+            <h3> Late Night Thoughts Nobody Asked For</h3>
+            <p class="date">Published: Jan 2025</p>
+            <p>Sometimes we think too much… other times we think too weird. Welcome to both.</p>
+            <a href="#" class="readmore">Read More →</a>
+        </article>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 SmileSpace — Stay smiling! 😄</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
